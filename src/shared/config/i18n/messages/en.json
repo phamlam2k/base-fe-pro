@@ -960,7 +960,7 @@
     "replaceResultFile": "Replace result file",
     "confirmTesting": "Confirm (lab)",
     "overdueInspection": "Inspection overdue",
-    "overdueInspectionNote": "Past the inspection start time — cannot confirm. The contractor must create a new request.",
+    "overdueInspectionNote": "Request expired (more than 24 hours after the inspection start time) — cannot confirm. The contractor must create a new request.",
     "overdueInspectionBlocked": "Inspection is overdue — please reschedule the inspection time before proceeding.",
     "needResultFileFirst": "Lab result file required — the contractor has not uploaded a result file yet.",
     "gpsDeniedTitle": "Location (GPS) permission required",

@@ -13,8 +13,11 @@ export function statusColorClass(value: string): string {
   return "text-amber-600";
 }
 
+/** Phiếu hết hạn sau proposedAt + 24h (khớp backend PROPOSED_EXPIRY_HOURS). */
+export const PROPOSED_EXPIRY_MS = 24 * 60 * 60 * 1000;
+
 /**
- * Phiếu đã QUÁ thời gian bắt đầu nghiệm thu (proposedAt) mà còn ở giai đoạn chờ.
+ * Phiếu đã HẾT HẠN (quá proposedAt + 24h) mà còn ở giai đoạn chờ.
  * Tính client-side (real-time theo đồng hồ máy) — dùng để khoá nút + badge tức thời;
  * BE cũng trả `isOverdue` (nguồn chuẩn) + enforce khi xác nhận.
  */
@@ -26,7 +29,10 @@ export function isRequestOverdue(req: {
   if (req.isOverdue) return true;
   if (!req.proposedAt) return false;
   const pending = ["pending", "supplement", "confirmed"].includes(req.status);
-  return pending && new Date(req.proposedAt).getTime() < Date.now();
+  return (
+    pending &&
+    new Date(req.proposedAt).getTime() + PROPOSED_EXPIRY_MS < Date.now()
+  );
 }
 
 export const WORK_LEVELS = [

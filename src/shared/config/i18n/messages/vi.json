@@ -960,7 +960,7 @@
     "replaceResultFile": "Thay file kết quả",
     "confirmTesting": "PTN xác nhận",
     "overdueInspection": "Quá hạn nghiệm thu",
-    "overdueInspectionNote": "Đã quá thời gian bắt đầu nghiệm thu — không thể xác nhận. Nhà thầu cần tạo lại phiếu.",
+    "overdueInspectionNote": "Phiếu đã hết hạn (quá 24 giờ sau thời gian bắt đầu nghiệm thu) — không thể xác nhận. Nhà thầu cần tạo lại phiếu.",
     "overdueInspectionBlocked": "Đã quá hạn nghiệm thu — vui lòng chỉnh lại thời gian nghiệm thu trước khi thực hiện.",
     "needResultFileFirst": "Cần file kết quả thí nghiệm — nhà thầu chưa nộp file kết quả.",
     "gpsDeniedTitle": "Cần cấp quyền vị trí (GPS)",
